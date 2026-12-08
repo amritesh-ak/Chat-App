@@ -2,7 +2,7 @@
 
 A modern MERN-based one-to-one messaging application with JWT authentication, image sharing, and a clean, responsive interface.
 
-Conectify is a collaborative full-stack development project focused on building a reliable, scalable, and user-friendly messaging platform.
+Conectify is a collaborative full-stack development project focused on building a reliable, scalable, and user-friendly messaging platforms.
 
 ---
 
